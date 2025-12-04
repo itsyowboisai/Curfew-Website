@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curfew Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="container">
+    <h2>Ask Us About Curfew</h2>
+    <input type="text" id="questionInput" placeholder="Type your question here...">
+    <button onclick="answerQuestion()">Submit Question</button>
+    <div id="answerBox"></div>
+</div>
+
+
+<div class="container">
+    <h2>Suggestion Form</h2>
+    <textarea id="suggestionText" rows="4" placeholder="Write your suggestion here..."></textarea>
+    <button onclick="submitSuggestion()">Submit Suggestion</button>
+    <div id="suggestResult"></div>
+</div>
+
+
+<div class="container">
+    <h2>QR Code for Full Guidelines</h2>
+    <p>Scan this QR code to view the full Curfew Guidelines PDF.</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://example.com/CurfewGuidelines.pdf">
+</div>
+
+
+<div class="container">
+    <h2>Mini Poll</h2>
+    <label>Do you agree with the current curfew hours?</label>
+    <select id="pollSelect">
+        <option value="" disabled selected>Select your answer</option>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+        <option value="Maybe">Maybe</option>
+    </select>
+    <button onclick="submitPoll()">Submit Answer</button>
+    <div id="pollResult"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
